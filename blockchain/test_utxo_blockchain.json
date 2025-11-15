@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "Header": {
+        "Index": 0,
+        "Timestamp": 1763199958,
+        "PrevHash": "0",
+        "MerkleRoot": "d07c850028cf3a54911667e342325f6334e06d0d3616aa07dee738a92f25cb2f",
+        "Hash": "e02d0bfea7943a3d9cfeaf3a336e0cca16a6e212ce73bd12c7fca954431ee501",
+        "Nonce": 0,
+        "Signature": "",
+        "PublicKey": ""
+      },
+      "Data": {
+        "Transactions": [
+          {
+            "ID": "0467a340c06a7dca4997c194349b7469a669d90cb50480d6f6cbf8bfc7c42db3",
+            "From": "System",
+            "To": "Genesis",
+            "Value": 0,
+            "Timestamp": 1763199958,
+            "Signature": "",
+            "PublicKey": ""
+          }
+        ]
+      }
+    },
+    {
+      "Header": {
+        "Index": 1,
+        "Timestamp": 1763199958,
+        "PrevHash": "e02d0bfea7943a3d9cfeaf3a336e0cca16a6e212ce73bd12c7fca954431ee501",
+        "MerkleRoot": "fc4171afe7d2cda5b115553bb2e67059a60783cb6f2d30f6fb669610a84c99e4",
+        "Hash": "00b1f779a5c5c43097930fb4c26dbaacde729218be134f8cca3742fe0e8abdc6",
+        "Nonce": 231,
+        "Signature": "0dead0a28cf71f47ab0b93b1211c772af982c7322bcfabb49b512d573bacfb0c0038923a92ef7d538b6f849f1973d711fa62583d8f041f2446755e5d155b56cc0e0ce6012255467487b75499cec9252a4bd145396d7a29436fae684f87946fbb1de2ef260ef99205d631ed37a0ca945a527cefd21e0561f1f08551ea7ba58f8184970a672f0a3f04cec647651171c7da1df4fa642ef0d7d7696af02fe6a34d3e9c51edbe83f49041382defb4f26878fa7608e139776b80be199227da81839c116425c9b2c36d37ffc3108b77b4a694a5615737d7d30f59908fb8f1fe60819fb9e3bffdebfb24c95c756b3256206e1f9efef2fe061c207cffa43dcb196dece5d2",
+        "PublicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyVtP92dmixmCp7g1Cwng\n1VNhKvHLJWqk6leYCS4c9nBgXeYPcJWRLZn3Nq1ykIwDl2Zid/7z3os5QaAznDY7\n8xvhhRALg+gZkGqJI1kQY5CAHy9MvP5bqPkMvnCifaZ6+RpS51Fhq3y3fOTSHi35\nWG4K1SSRBsXBXR6L6+tRSFfK3t7jHZAoXn6cxGAh+Ys1qTfgi30olSkWjWtCNyLx\n/+oI5gqNQaH0J4/YJ8Tp/fs4wmSPJGtVzeegeujTfqOn614x0uqZ0qlNH+F+CZPb\nsq1Ok5thnbpIxylbbo7xaSO7DJMG1+KyjzNusSie+PZ4A4FTaxUBNU4HqxOr3jyW\n1wIDAQAB\n-----END PUBLIC KEY-----\n"
+      },
+      "Data": {
+        "Transactions": [
+          {
+            "ID": "c4ed7bb600f8c60f804549977522252d182d08b5b6c409a6550b125b56bb8266",
+            "From": "System",
+            "To": "02cd861aa6246ad95cd2438b76c1417f72b51c0007ca66576cf33482660c1b26",
+            "Value": 50,
+            "Timestamp": 1763199958,
+            "Signature": "",
+            "PublicKey": ""
+          },
+          {
+            "ID": "cb6d79e567c15c9d72a3c224a68cb4a55617730e438bbd3ff5bdc8fd4cbde377",
+            "From": "ebac88153df4f5302a147de4cc4f59bc10e336bf5e86294141aab2bbca3f5b83",
+            "To": "e044b1dbafa2d5fa837e8b835fcf452e36f64612aa45be00fdbc30ab7ee13e87",
+            "Value": 25,
+            "Timestamp": 1763199958,
+            "Signature": "7dffcdd70efe37abd51a9fa8e92b7b454c22fe31207dc723fdc48cda57fd77bad0271c440434667b81d8bebc45ae73b8b364177b9577df13f0bb186e9b491bcc00fe0431d02c847643a7cac4b52824a5dc108a145b915bfb744c158f1fbde70d27a51f80ca7f3f9a64a72c64b23be780fa0403cd92de4d898380cc4e6533f208e3a2acff256099f228923529a287fc66b6200bdc1e5c1667d1a15b6e6bf44c54265666f0925fadb42672ad5f619faefd86f84e0602bce7272575fd9c1658e77d0e3ad964babf3fc2df4a013d890a3722dcf269e58c22fba43ff2aef7232c16a6014c0dfe7137c8617b2a3b3dac1de25c62c0e4cfc8bbcdab4c30602fd7632314",
+            "PublicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA21OI6gj/6VPPJEGM7fN4\nJFev/k4zRtvg2qNqNxjxST47Bo1fdTTE7KbgrAJXZtS2KPeL4gENvf7UR3vNgF3v\nSvf9/tEmF+N7l1jhCab+hm/WqOwCGPTM19HcfZBtRZLT/XPnYvtsHkXrHvBQuafI\nDJtJ/Gc7MVQhZYn5T95K4Yj650Ixf/PGvSMFbz5HuTS4KlFJkubxxljzc7Y0Ihb+\nPwUXHTI7PY06WYsE4mjaLXIeuy7W0pBgJoXSs49GGU/fU6eYwWRhkH4yn4nUDRJ6\nKZ/RcEWz4S/Kr05hndjVlJlld4RStpJEqgfSP8I8LKvd1CTwaLZ3f2jNuiwiMG5q\nfQIDAQAB\n-----END PUBLIC KEY-----\n"
+          }
+        ]
+      }
+    }
+  ],
+  "transactionPool": {
+    "Transactions": []
+  },
+  "utxos": {
+    "0467a340c06a7dca4997c194349b7469a669d90cb50480d6f6cbf8bfc7c42db3:0": {
+      "TxID": "0467a340c06a7dca4997c194349b7469a669d90cb50480d6f6cbf8bfc7c42db3",
+      "Index": 0,
+      "Address": "Genesis",
+      "Value": 0
+    },
+    "c4ed7bb600f8c60f804549977522252d182d08b5b6c409a6550b125b56bb8266:0": {
+      "TxID": "c4ed7bb600f8c60f804549977522252d182d08b5b6c409a6550b125b56bb8266",
+      "Index": 0,
+      "Address": "02cd861aa6246ad95cd2438b76c1417f72b51c0007ca66576cf33482660c1b26",
+      "Value": 50
+    },
+    "cb6d79e567c15c9d72a3c224a68cb4a55617730e438bbd3ff5bdc8fd4cbde377:0": {
+      "TxID": "cb6d79e567c15c9d72a3c224a68cb4a55617730e438bbd3ff5bdc8fd4cbde377",
+      "Index": 0,
+      "Address": "e044b1dbafa2d5fa837e8b835fcf452e36f64612aa45be00fdbc30ab7ee13e87",
+      "Value": 25
+    },
+    "cb6d79e567c15c9d72a3c224a68cb4a55617730e438bbd3ff5bdc8fd4cbde377:1": {
+      "TxID": "cb6d79e567c15c9d72a3c224a68cb4a55617730e438bbd3ff5bdc8fd4cbde377",
+      "Index": 1,
+      "Address": "ebac88153df4f5302a147de4cc4f59bc10e336bf5e86294141aab2bbca3f5b83",
+      "Value": 75
+    }
+  }
+}
